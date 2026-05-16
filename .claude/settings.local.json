@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "WebFetch(domain:github.com)",
+      "Bash(node -e \"const si = require\\('d:/UIT/Porfolio/node_modules/react-icons/si/index.js'\\); const keys = Object.keys\\(si\\); ['csharp','azure','dotnet','express','rabbitmq','dart','supabase','githubactions','jenkins','postman','nextdotjs'].forEach\\(k => { const match = keys.find\\(x => x.toLowerCase\\(\\) === 'si' + k\\); console.log\\(k + ' ->', match || 'NOT FOUND'\\); }\\);\")",
+      "Bash(node -e \"const si = require\\('d:/UIT/Porfolio/node_modules/react-icons/si/index.js'\\); const keys = Object.keys\\(si\\); ['sharp','microsoftazure','azure','csharp','windowsazure','azuredevops'].forEach\\(k => { const match = keys.find\\(x => x.toLowerCase\\(\\) === 'si' + k\\); console.log\\(k + ' ->', match || 'NOT FOUND'\\); }\\); const azureMatches = keys.filter\\(x => x.toLowerCase\\(\\).includes\\('azure'\\)\\); console.log\\('azure matches:', azureMatches.slice\\(0,5\\)\\); const csharpMatches = keys.filter\\(x => x.toLowerCase\\(\\).includes\\('sharp'\\)\\); console.log\\('sharp matches:', csharpMatches.slice\\(0,5\\)\\);\")",
+      "Bash(node -e \"const si = require\\('d:/UIT/Porfolio/node_modules/react-icons/si/index.js'\\); const keys = Object.keys\\(si\\); ['nodejs','nodedotjs','flutter','kubernetes','terraform','postgresql','redis','mongodb'].forEach\\(k => { const match = keys.find\\(x => x.toLowerCase\\(\\) === 'si' + k\\); console.log\\(k + ' ->', match\\); }\\);\")",
+      "Bash(npx next *)",
+      "Bash(Get-ChildItem -Path \"d:\\\\UIT\\\\Porfolio\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(copy \"d:\\\\UIT\\\\Porfolio\\\\public\\\\icon.png\" \"d:\\\\UIT\\\\Porfolio\\\\src\\\\app\\\\icon.png\")",
+      "PowerShell(Copy-Item \"d:\\\\UIT\\\\Porfolio\\\\public\\\\icon.png\" \"d:\\\\UIT\\\\Porfolio\\\\src\\\\app\\\\icon.png\")"
+    ]
+  }
+}
