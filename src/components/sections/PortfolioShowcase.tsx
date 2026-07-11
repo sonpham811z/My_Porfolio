@@ -113,7 +113,7 @@ const activities = [
     dot: "#ef4444",
   },
   {
-    name: "DataThon 2025",
+    name: "DataThon 2026",
     role: null,
     period: "2026",
     type: "Competition",

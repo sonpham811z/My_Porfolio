@@ -38,6 +38,9 @@ export interface ExperienceEntry {
   type: "education" | "internship" | "freelance" | "project" | "opensource" | "research";
   role: string;
   organization: string;
+  organizationUrl?: string;
+  /** Path to company/organization logo in /public */
+  logo?: string;
   location?: string;
   period: string;
   description: string;

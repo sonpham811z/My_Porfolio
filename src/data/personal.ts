@@ -15,7 +15,7 @@ export const personalInfo: PersonalInfo = {
     "NLP Researcher",
     "Problem Solver",
   ],
-  bio: "Second-year Information Systems student at UIT-VNUHCM (GPA 8.6/10) with hands-on experience building production-grade backend systems and cloud-native infrastructure. Published researcher at EACL 2026 & CLEF 2026. Seeking a Software Engineer Intern role to contribute backend and DevOps expertise.",
+  bio: "Third-year Information Systems student at UIT-VNUHCM (GPA 8.6/10) with hands-on experience building production-grade backend systems and cloud-native infrastructure. Published researcher at EACL 2026 & CLEF 2026. Seeking a Software Engineer Intern role to contribute backend and DevOps expertise.",
   email: "thaisonpham243@gmail.com",
   phone: "0327299509",
   location: "Ho Chi Minh City, Vietnam",

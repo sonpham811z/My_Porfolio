@@ -8,7 +8,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, User, FolderGit2, Mail } from "lucide-react";
+import { Menu, X, User, Briefcase, FolderGit2, Mail } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import { navItems } from "@/data/navigation";
 import { navMenuVariants, navItemVariants } from "@/lib/animations";
@@ -17,6 +17,7 @@ import { cn } from "@/lib/utils";
 // Map icon name strings to lucide components
 const iconMap: Record<string, React.ElementType> = {
   User,
+  Briefcase,
   FolderGit2,
   Mail,
 };

@@ -8,6 +8,25 @@ import type { ExperienceEntry } from "@/types";
 
 export const experiences: ExperienceEntry[] = [
   {
+    id: "aipower",
+    type: "internship",
+    role: "Software Engineer Intern",
+    organization: "AIPower",
+    organizationUrl: "https://aipower.vn/",
+    logo: "/logo/AIPower.jpg",
+    location: "Ho Chi Minh City, Vietnam",
+    period: "Mar 2026 — Jul 2026",
+    description:
+      "Backend developer on HannahOlala — an e-commerce platform for the cosmetics brand of the same name — working under the direct mentorship of a team leader.",
+    technologies: [],
+    highlights: [
+      "Developed the Inventory (warehouse) management module on the vendor site",
+      "Built the Marketing module supporting campaign features for the brand",
+      "Implemented the Orders Management module for vendor-side order processing",
+      "Collaborated closely with and was mentored by the team leader throughout the project",
+    ],
+  },
+  {
     id: "uit",
     type: "education",
     role: "B.Sc. Information Systems",

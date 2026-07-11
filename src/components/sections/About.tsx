@@ -9,7 +9,6 @@ import { personalInfo } from "@/data/personal";
 import {
   staggerContainer,
   staggerChild,
-  fadeInLeft,
   fadeInRight,
   viewportOnce,
 } from "@/lib/animations";
@@ -21,7 +20,7 @@ export default function About() {
   const isInView = useInView(ref, viewportOnce);
 
   const scrollToProjects = () =>
-    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("showcase")?.scrollIntoView({ behavior: "smooth" });
 
   return (
     <SectionWrapper id="about" animated={false}>
